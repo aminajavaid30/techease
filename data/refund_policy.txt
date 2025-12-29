@@ -1,0 +1,48 @@
+TechEase Refund and Cancellation Policy
+
+Money-Back Guarantee:
+We offer a 14-day money-back guarantee on all subscription plans. If you're not completely satisfied with TechEase, you can request a full refund within 14 days of your initial purchase.
+
+Refund Eligibility:
+- Applies to first-time purchases only
+- Must be requested within 14 days of purchase date
+- Available for monthly and annual subscriptions
+- Does not apply to renewal charges
+- Add-on purchases are non-refundable after activation
+
+How to Request a Refund:
+1. Contact our support team at support@techease.com
+2. Include your account email and reason for refund (optional)
+3. Refunds are processed within 5-7 business days
+4. Refund will be issued to the original payment method
+
+Cancellation Policy:
+You can cancel your subscription at any time:
+- Monthly plans: Cancel anytime, access continues until end of billing period
+- Annual plans: Cancel anytime, no refund for remaining months (except within 14-day guarantee)
+- No cancellation fees
+- All data is retained for 30 days after cancellation
+
+Data Export:
+Before cancelling, you can export:
+- All conversation history
+- Customer data
+- Knowledge base articles
+- Analytics reports
+- Custom configurations
+
+To export your data, go to Settings > Data Export
+
+Account Reactivation:
+- Cancelled accounts can be reactivated within 30 days
+- All data and settings will be restored
+- After 30 days, accounts are permanently deleted
+
+Special Circumstances:
+If you experience technical issues or service disruptions, please contact support. We may offer:
+- Service credits
+- Extended trial periods
+- Prorated refunds for significant outages
+- Free months of service
+
+For questions about refunds or cancellations, contact support@techease.com or call 1-800-TECHEASE.

@@ -1,0 +1,25 @@
+TechEase Product Guide
+
+Overview:
+TechEase is an all-in-one customer support solution designed for modern businesses. Our platform combines AI automation, live chat, email management, and knowledge base management in a single interface.
+
+Key Features:
+1. AI-Powered Chatbot: Automatically respond to common customer queries using natural language processing.
+
+2. Multi-Channel Support: Manage conversations from email, chat, social media, and phone in one unified inbox.
+
+3. Knowledge Base: Create and manage a searchable knowledge base with articles, FAQs, and video tutorials.
+
+4. Analytics Dashboard: Track key metrics including response time, customer satisfaction, and ticket resolution rates.
+
+5. Team Collaboration: Assign tickets, add internal notes, and collaborate with team members in real-time.
+
+6. Custom Workflows: Automate repetitive tasks with customizable workflows and triggers.
+
+Getting Started:
+1. Sign up for a free trial at techease.com
+2. Configure your workspace and add team members
+3. Connect your communication channels (email, chat widget, etc.)
+4. Set up your knowledge base
+5. Train the AI chatbot with your FAQs
+6. Start managing customer inquiries!

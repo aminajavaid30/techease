@@ -1,0 +1,50 @@
+TechEase Pricing Structure
+
+Starter Plan - $29/month:
+- 1 user account
+- 500 tickets per month
+- Email and chat support
+- Basic knowledge base
+- AI chatbot (100 conversations/month)
+- Standard integrations
+
+Professional Plan - $79/month:
+- 5 user accounts
+- 2,000 tickets per month
+- Email, chat, and phone support
+- Advanced knowledge base with analytics
+- AI chatbot (1,000 conversations/month)
+- All integrations included
+- Custom workflows
+- Priority support
+
+Enterprise Plan - Custom Pricing:
+- Unlimited users
+- Unlimited tickets
+- Dedicated account manager
+- 24/7 premium support
+- Advanced AI customization
+- Custom integrations and API access
+- SLA guarantees (99.9% uptime)
+- White-label options
+- On-premise deployment available
+
+Annual Billing Discount:
+Save 20% by paying annually on any plan.
+
+Enterprise Pricing:
+For enterprise customers, we provide custom quotes based on:
+- Number of team members
+- Expected ticket volume
+- Required integrations
+- Custom feature requirements
+- Service level agreements
+- Training and onboarding needs
+
+Contact our sales team at sales@techease.com for enterprise pricing.
+
+Add-ons (Available for all plans):
+- Additional AI conversations: $10 per 1,000 conversations
+- Extra user seats: $15 per user per month
+- Advanced analytics: $25 per month
+- Priority phone support: $50 per month
